@@ -18,8 +18,8 @@
 ### Demo User
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit 
   the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
+* When I'm on either the `/signup` or `/login` pages:
+  * I can click on a Demo User button to log me in and allow me access as a normal user.
 
 ### Log Out
 * As a logged in user, I want the ability to log out in any page via a "log out" button in the user dropdown.
