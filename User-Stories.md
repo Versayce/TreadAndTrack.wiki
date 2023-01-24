@@ -1,4 +1,4 @@
-## Auth
+# Auth
 ### Sign Up
 * As an unregistered user, I want to be able to sign up for the site via a sign-up form.
 * When I'm on the `/signup` page:
@@ -27,7 +27,7 @@
   * I can log out of my account and be redirected to the home page.
 #
 
-## Events and Groups
+# Events and Groups
 ### Create Event
 * As a registered user I will have the ability to create an event that other people can join. 
   * Other users can rate my event and leave comments on the event page. 
@@ -46,7 +46,7 @@
   * This should delete my event and all of its related information including the group which belongs to it.
 #
 
-## Cars
+# Cars
 ### Create Car
 * As a registered user I will have the ability to create a car or cars and display its information on my user page. 
   * Other users will be able to rate my car. 
