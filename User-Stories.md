@@ -1,6 +1,5 @@
 
 ## Auth
-***
 ### Sign Up
 #
 
