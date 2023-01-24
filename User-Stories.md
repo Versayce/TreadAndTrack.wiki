@@ -3,10 +3,10 @@
 * ### Sign Up
 #
 
-### Log In
+* ### Log In
 #
 
-### Demo User
+* ### Demo User
 #
 
 
