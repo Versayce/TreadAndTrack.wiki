@@ -28,16 +28,16 @@ Tread and Track is a website for creating car-based events that users can sign u
 * Users will be able to add their car to a car page to display it's information in a card that also gets displayed on their profile.
 * Users will be able to edit their car information.
 * Users can have a list of multiple cars and choose which one to feature on their page.
-** for 
 * People will be able to leave a rating between 1-5.
 #
 
-### 5. 
-* PLACEHOLDER
-* PLACEHOLDER
+### 5. Event Groups
+* When users join an event, a group is created, listing all event users.
+* Other users who've joined the event can click on one of the group users and see their user car card pop up. (or user page onclick)
 #
 
-### Bonus Features
+### Possible Future Bonus Features
 * Verified organizations will be able to create events, while users will only be able to join events.
-* United States will be split into multiple regions. Users will have the choice to select their general region and get weather updates for track events 
+* United States will be split into multiple regions. Users will have the choice to select their general region and get weather updates for tracks
   in their area.
+* Car shows can be created and users can join as an event "Participant" and users will be able to vote for top 3 cars.
