@@ -27,7 +27,7 @@
     * I can log out of my account and be redirected to the home page.
 #
 
-## Events
+## Events and Groups
 ### Create Event
 * As a registered user I will have the ability to create an event that other people can join. 
   * Other users can rate my event and leave comments on the event page. 
