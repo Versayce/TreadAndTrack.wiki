@@ -68,13 +68,13 @@
 * As a registered user I will have the ability to create new comment on an event. 
   * I will also be able to leave a rating along with my written comment. 
 
-### Viewing Comment
+### Viewing Comments
 * As a registered user, I should be able to read comments that other users placed on events, see their ratings and see ratings of user cars.
 
-### Updating Comment
+### Updating Comments
 * As the creator of a comment, I would like to have the ability to edit my comment.
 
-### Deleting Comment
+### Deleting Comments
 * As the creator of a comment, I would like the ability to delete my comment incase I don't like what I said.
 #
 
