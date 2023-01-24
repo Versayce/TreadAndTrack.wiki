@@ -1,6 +1,6 @@
 
 ## Auth
-### Sign Up
+* ### Sign Up
 #
 
 ### Log In
