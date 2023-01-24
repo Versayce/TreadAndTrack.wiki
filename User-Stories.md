@@ -78,7 +78,7 @@
 * As the creator of a comment, I would like the ability to delete my comment incase I don't like what I said.
 #
 
-## Tracks
+# Tracks
 ### Viewing Tracks
 * As a user I'd like to be able to select the region of the United States I live in and be provided with tracks near me.
 * As a registered user, I will be able to click into a "Tracks" page and get relevant weather information for the tracks in my area.
