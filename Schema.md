@@ -1,3 +1,3 @@
 ## Database Schema:
 
-<img src="https://user-images.githubusercontent.com/108039296/214227750-64969f2f-401f-4d91-81c3-ab3495f604b4.png"/>
+![Tread Track Project (1)](https://user-images.githubusercontent.com/108039296/214228842-27e2aef0-327a-4382-aab5-e9495c8d811e.png)
