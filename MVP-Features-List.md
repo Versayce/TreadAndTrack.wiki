@@ -1,5 +1,4 @@
 
-***
 # Features
 
 Tread and Track is a website for creating car-based events that users can sign up for, leave comments and review each event. 
