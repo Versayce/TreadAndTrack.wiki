@@ -1,3 +1,3 @@
 Welcome to the Tread&&Track wiki!
 
-[[ Link text | Home ]]
+[Home](https://github.com/Versayce/TreadAndTrack/wiki/Home)
