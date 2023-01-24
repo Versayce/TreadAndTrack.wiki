@@ -6,7 +6,11 @@ Tread and Track is a website for creating car-based events that users can sign u
 
 
 ### 1. Auth / Account Creation, Log in, Log out, Demo User Login:
-* PLACEHOLDER
+* Users can sign up, log in, and log out.
+* Users can use a demo login to try the site.
+* Users can't use certain features without logging in (like posting characters and commenting on them).
+* Logged in users are directed to their profile page which displays their characters.
+* Logged out users are directed to a page displaying several recent character posts.
 
 
 ### 2. Meets/Events:
