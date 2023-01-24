@@ -19,12 +19,16 @@ Tread and Track is a website for creating car-based events that users can sign u
 #
 
 ### 3. Comments/Reviews:
-* PLACEHOLDER
-* PLACEHOLDER
+* Users can create comments/leave reviews on events that they have added to their events list (ideally after the date on the event has passed)
+* Users should be able to see other reviews and an average rating of the event.
+* Users should be able to delete their review and edit what they have written along with their review score.
 #
 
 ### 4. User Cars:
 * Users will be able to add their car to a car page to display it's information in a card that also gets displayed on their profile.
+* Users will be able to edit their car information.
+* Users can have a list of multiple cars and choose which one to feature on their page.
+** for 
 * People will be able to leave a rating between 1-5.
 #
 
