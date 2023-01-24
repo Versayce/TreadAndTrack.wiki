@@ -1,8 +1,7 @@
 
 # Features
 
-Tread and Track is a website for creating car-based events that users can sign up for, leave comments and review each event. 
-
+Tread and Track is a website for creating car-based events that users can sign up for, leave comments and review each event. Users can also create and add a car to their car list to feature their builds on their page.
 
 
 ### 1. Auth / Account Creation, Log in, Log out, Demo User Login:
