@@ -1,6 +1,6 @@
 
 ## Auth
-1. ### Sign Up
+### 1. Sign Up
 > * asdas
 # 
 
