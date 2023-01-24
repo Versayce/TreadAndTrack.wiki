@@ -1,3 +1,4 @@
 Welcome to the Tread&&Track wiki!
 
-[Features](https://github.com/Versayce/TreadAndTrack/wiki/MVP-Features-List)
+ - [Features](https://github.com/Versayce/TreadAndTrack/wiki/MVP-Features-List)
+ - [Schema]
