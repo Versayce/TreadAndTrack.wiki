@@ -46,7 +46,7 @@
   * This should delete my event and all of its related information including the group which belongs to it.
 #
 
-# Comments/Ratings
+# Event Comments/Ratings
 ### Create Comment
 * As a registered user I will have the ability to create new comment on an event. 
   * I will also be able to leave a rating along with my written comment. 
@@ -77,6 +77,22 @@
 * As the owner of a car, I should be able to delete any car on my user page.
   * This should delete my car and remove it from my user page.
 #
+
+# Car Comments/Ratings
+### Create Comment
+* As a registered user I will have the ability to create new comment on a car. 
+  * I will also be able to leave a rating along with my written comment. 
+
+### Viewing Comments
+* As a registered user, I should be able to read comments that other users placed on cars and see ratings of relevant car.
+
+### Updating Comments
+* As the creator of a comment, I would like to have the ability to edit my comment.
+
+### Deleting Comments
+* As the creator of a comment, I would like the ability to delete my comment incase I don't like what I said.
+#
+
 
 # Tracks
 ### Viewing Tracks
