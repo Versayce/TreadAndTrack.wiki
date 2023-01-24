@@ -1,13 +1,13 @@
 
 ## Auth
 ***
-# Sign Up
+### Sign Up
 #
 
-# Log In
+### Log In
 #
 
-# Demo User
+### Demo User
 #
 
 
