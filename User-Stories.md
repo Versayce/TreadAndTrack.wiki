@@ -1,8 +1,10 @@
 
+***
+
 ## Auth
-> ### Sign Up
-  * asdas
-  * asdasd
+### Sign Up
+  * 
+  * 
 # 
 
 * ### Log In
@@ -10,5 +12,3 @@
 
 * ### Demo User
 #
-
-
