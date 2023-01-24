@@ -1,3 +1,5 @@
+
+***
 # Features
 
 Tread and Track is a website for creating car-based events that users can sign up for, leave comments and review each event. 
@@ -5,7 +7,7 @@ Tread and Track is a website for creating car-based events that users can sign u
 ***
 
 
-### 1. Auth / Account Creation, Log in, Log out, Demo User Login:
+1. Auth / Account Creation, Log in, Log out, Demo User Login:
 * PLACEHOLDER
 * PLACEHOLDER
 ***
@@ -34,4 +36,3 @@ Tread and Track is a website for creating car-based events that users can sign u
 * Verified organizations will be able to create events, while users will only be able to join events.
 * United States will be split into multiple regions. Users will have the choice to select their general region and get weather updates for track events 
   in their area.
-***
