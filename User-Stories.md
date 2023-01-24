@@ -63,6 +63,21 @@
   * This should delete my car and remove it from my user page.
 #
 
+# Comments/Ratings
+### Create Comment
+* As a registered user I will have the ability to create new comment on an event. 
+  * I will also be able to leave a rating along with my written comment. 
+
+### Viewing Comment
+* As a registered user, I should be able to read comments that other users placed on events, see their ratings and see ratings of user cars.
+
+### Updating Comment
+* As the creator of a comment, I would like to have the ability to edit my comment.
+
+### Deleting Comment
+* As the creator of a comment, I would like the ability to delete my comment incase I don't like what I said.
+#
+
 ## Tracks
 ### Viewing Tracks
 * As a user I'd like to be able to select the region of the United States I live in and be provided with tracks near me.
