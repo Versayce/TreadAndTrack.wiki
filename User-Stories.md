@@ -45,4 +45,29 @@
 * As the owner of an event, I should be able to delete my event and remove users from the event groups
   * This should delete my event and all of its related information including the group which belongs to it.
 #
+
+## Cars
+### Create Car
+* As a registered user I will have the ability to create a car or cars and display its information on my user page. 
+  * Other users will be able to rate my car. 
+
+### Viewing Cars
+* As a registered user, while on another users page, I'll be able to see a list of their cars.
+  * I'll be able to see relevant car information on each cars card.
+
+### Updating Cars
+* As the owner of a car, I should be able to update any cars on my user page.
+
+### Deleting Cars
+* As the owner of a car, I should be able to delete any car on my user page.
+  * This should delete my car and remove it from my user page.
+#
+
+## Tracks
+### Viewing Tracks
+* As a user I'd like to be able to select the region of the United States I live in and be provided with tracks near me.
+* As a registered user, I will be able to click into a "Tracks" page and get relevant weather information for the tracks in my area.
+
+
+   
    
