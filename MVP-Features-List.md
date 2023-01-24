@@ -7,12 +7,11 @@ Tread and Track is a website for creating car-based events that users can sign u
 
 ### 1. Auth / Account Creation, Log in, Log out, Demo User Login:
 * PLACEHOLDER
-* PLACEHOLDER
 
 
-### 2. Events:
-* PLACEHOLDER
-* PLACEHOLDER
+### 2. Meets/Events:
+* Logged in users or "Organizations" can create events that other users can join.
+* Event owners can change the details of their event, or delete it entirely.
 
 ### 3. Comments/Reviews:
 * PLACEHOLDER
