@@ -31,5 +31,5 @@
 * As a logged in user, I want the ability to log out in any page via a "log out" button in the user dropdown.
   * While on any page of the site:
     * I can log out of my account and be redirected to the home page.
-
+#
    
