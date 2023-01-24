@@ -13,6 +13,7 @@ Tread and Track is a website for creating car-based events that users can sign u
 
 ### 4. User Cars:
 * Users will be able to add their car to a car page to display it's information in a card that also gets displayed on their profile.
+* People will be able to leave a rating between 1-5.
 
 ### 5. 
 * szdfzdfsdf
